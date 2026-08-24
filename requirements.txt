@@ -1,0 +1,17 @@
+pandas==3.0.2
+numpy==2.4.4
+scikit-learn==1.8.0
+scipy==1.17.1
+matplotlib==3.10.8
+optuna==4.9.0
+shap==0.52.0
+fastapi==0.141.1
+pytest==9.1.1
+joblib==1.5.3
+uvicorn==0.52.1
+pydantic>=2.0
+httpx
+nbformat
+ipykernel
+nbclient
+nbconvert

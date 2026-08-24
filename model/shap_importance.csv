@@ -1,0 +1,53 @@
+,0
+cat__Contract_Month-to-month,0.11847593107307947
+num__charges_par_mois_anciennete,0.09134442487898721
+cat__InternetService_Fiber optic,0.049599172581283976
+cat__OnlineSecurity_No,0.031123160275634863
+cat__Contract_Two year,0.02717186708881615
+num__MonthlyCharges,0.020619259941587684
+cat__TechSupport_No,0.01649200706255426
+cat__PaymentMethod_Electronic check,0.014091230709554387
+num__tenure,0.009384987855260794
+num__TotalCharges,0.007882886921985804
+cat__InternetService_DSL,0.005873853519255817
+cat__StreamingMovies_Yes,0.004539160915663764
+cat__PaperlessBilling_No,0.00392848205737129
+cat__PaperlessBilling_Yes,0.003633399596521005
+cat__tenure_bucket_0-6,0.0031754368484132925
+cat__Contract_One year,0.0031681159507519255
+cat__MultipleLines_No,0.0024297140266718816
+cat__StreamingTV_Yes,0.0024020180019768164
+cat__PaymentMethod_Mailed check,0.0022512177199749852
+cat__OnlineBackup_No,0.001908745588188074
+cat__TechSupport_Yes,0.0017998958015385891
+cat__OnlineSecurity_Yes,0.001765779871521835
+cat__MultipleLines_Yes,0.0015659536492409326
+cat__MultipleLines_No phone service,0.0013776648631003594
+cat__PhoneService_Yes,0.0013633462156078771
+cat__PhoneService_No,0.0013370292632975671
+cat__StreamingMovies_No internet service,0.0012706598211214054
+cat__StreamingMovies_No,0.0011400099321279588
+cat__StreamingTV_No internet service,0.0011229993771217563
+num__nb_services,0.0011208384968790102
+num__SeniorCitizen,0.000988845074108669
+cat__TechSupport_No internet service,0.0008974569111923384
+cat__OnlineSecurity_No internet service,0.0008761553977356079
+cat__StreamingTV_No,0.0008198729756563662
+cat__Dependents_Yes,0.0007476571058320183
+cat__Dependents_No,0.0007266848298447099
+cat__OnlineBackup_No internet service,0.0007012758913942272
+cat__InternetService_No,0.0005649622300406484
+cat__PaymentMethod_Credit card (automatic),0.0004865721656468436
+cat__gender_Female,0.000451953491105076
+cat__DeviceProtection_No,0.00042071230765653307
+cat__OnlineBackup_Yes,0.00040800901201949367
+cat__PaymentMethod_Bank transfer (automatic),0.0003554583602561591
+cat__tenure_bucket_49-72,0.0003206988452597771
+cat__gender_Male,0.0003085497032945435
+cat__DeviceProtection_No internet service,0.00025818465677145423
+cat__tenure_bucket_25-48,0.00023291925620670065
+cat__DeviceProtection_Yes,0.00014270049824864723
+cat__Partner_No,0.00013305438217570687
+cat__Partner_Yes,0.0001326233548322933
+cat__tenure_bucket_7-12,5.695308907226741e-05
+cat__tenure_bucket_13-24,4.5748178225368074e-05

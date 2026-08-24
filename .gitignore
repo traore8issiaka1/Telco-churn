@@ -1,0 +1,15 @@
+venv/
+venv-churn/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+*.log
+.DS_Store
+model/train_test_split.joblib
+model/churn_pipeline_uncalibrated.joblib
+model/shap_artifacts.joblib
+model/optuna_study_rf.joblib
+model/tune_log.txt
+model/cv_results_f1.joblib
